@@ -1,0 +1,189 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #00695c;
+            margin-bottom: 20px;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .form-container {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            max-width: 450px;
+            margin: 0 auto 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            animation: slideUp 0.6s ease;
+        }
+
+        input,
+        button {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        input {
+            width: calc(100% - 20px);
+        }
+
+        button {
+            background: #00796b;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            background: #004d40;
+            transform: scale(1.03);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 0.6s ease;
+        }
+
+        th {
+            background: #00796b;
+            color: white;
+            padding: 12px;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        tr {
+            transition: background 0.3s;
+        }
+
+        tr:hover {
+            background: #f1f8f6;
+        }
+
+        .stop-btn {
+            background: #e53935 !important;
+        }
+
+        .stop-btn:hover {
+            background: #b71c1c !important;
+        }
+
+        .close-btn {
+            background: #6c757d !important;
+        }
+
+        /* Status Colors */
+        .status-not-started {
+            color: #757575;
+            font-weight: bold;
+        }
+
+        .status-started {
+            color: #1565c0;
+            font-weight: bold;
+        }
+
+        .status-in-progress {
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        .status-delayed {
+            color: #d32f2f;
+            font-weight: bold;
+        }
+
+        .status-closed {
+            color: #388e3c;
+            font-weight: bold;
+        }
+
+        .status-closed-delayed {
+            color: #8e24aa;
+            font-weight: bold;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+            thead tr {
+                display: none;
+            }
+            tr {
+                margin-bottom: 10px;
+                border: 1px solid #ddd;
+                border-radius: 8px;
+                padding: 10px;
+                background: #fff;
+            }
+            td {
+                text-align: right;
+                padding-left: 50%;
+                position: relative;
+                border: none;
+                border-bottom: 1px solid #eee;
+            }
+            td:before {
+                position: absolute;
+                left: 10px;
+                width: 45%;
+                white-space: nowrap;
+                font-weight: bold;
+                text-align: left;
+            }
+            td:nth-of-type(1):before { content: "Project Name"; }
+            td:nth-of-type(2):before { content: "Start Date Time"; }
+            td:nth-of-type(3):before { content: "Estimate Hours"; }
+            td:nth-of-type(4):before { content: "Total Time"; }
+            td:nth-of-type(5):before { content: "Status"; }
+            td:nth-of-type(6):before { content: "Close Time"; }
+            td:nth-of-type(7):before { content: "Action"; }
+        }
+    

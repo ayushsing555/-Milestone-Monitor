@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎯Milestone Monitor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+    <h1><i class="fas fa-tasks"></i> Milestone Monitor</h1>
+
+    <div class="form-container">
+        <input type="text" id="projectName" placeholder="Project Name">
+        <input type="number" id="estimateHours" placeholder="Estimate Hours">
+        <button onclick="addProject()"><i class="fas fa-plus"></i> Add Project</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Project Name</th>
+                <th>Start Date Time</th>
+                <th>Estimate Hours</th>
+                <th>Total Time</th>
+                <th>Status</th>
+                <th>Close Time</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="projectTable"></tbody>
+    </table>
+
+   <script src="script.js"></script>
+
+</body>
+
+</html>
